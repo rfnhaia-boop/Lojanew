@@ -1,0 +1,2397 @@
+{
+  "schemaVersion": 1,
+  "kind": "catalogo_referencia_nao_comercial",
+  "description": "Variedade, maturação, apresentação e lote são campos distintos. Sem preço ou estoque fictício.",
+  "sources": {
+    "Tomate": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+    "Manga": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+    "Abacaxi": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+    "Banana": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+    "Mamão": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+    "Laranja": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+    "Uva": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/"
+  },
+  "items": [
+    {
+      "id": "tomate-001",
+      "family": "Tomate",
+      "name": "Tomate italiano vermelho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-002",
+      "family": "Tomate",
+      "name": "Tomate italiano verde",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-003",
+      "family": "Tomate",
+      "name": "Tomate italiano de vez",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [
+        "tomate italiano verde e vermelho"
+      ],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-004",
+      "family": "Tomate",
+      "name": "Tomate salada vermelho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [
+        "tomate vermelho"
+      ],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-005",
+      "family": "Tomate",
+      "name": "Tomate salada verde",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [
+        "tomate verde"
+      ],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-006",
+      "family": "Tomate",
+      "name": "Tomate salada de vez",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [
+        "tomate verde e vermelho",
+        "tomate meio verde"
+      ],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-007",
+      "family": "Tomate",
+      "name": "Tomate cereja vermelho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-008",
+      "family": "Tomate",
+      "name": "Tomate grape vermelho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-009",
+      "family": "Tomate",
+      "name": "Tomate caqui vermelho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/tomates.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-010",
+      "family": "Tomate",
+      "name": "Tomate Débora",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-011",
+      "family": "Tomate",
+      "name": "Tomate Carmen",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-012",
+      "family": "Tomate",
+      "name": "Tomate mini italiano",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-013",
+      "family": "Tomate",
+      "name": "Tomate pera",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-014",
+      "family": "Tomate",
+      "name": "Tomate red grape",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "tomate-015",
+      "family": "Tomate",
+      "name": "Tomate caqui verde",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-016",
+      "family": "Manga",
+      "name": "Manga Palmer verde",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-017",
+      "family": "Manga",
+      "name": "Manga Palmer madura",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [
+        "manga palmer"
+      ],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-018",
+      "family": "Manga",
+      "name": "Manga Tommy Atkins madura",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [
+        "manga tommy"
+      ],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-019",
+      "family": "Manga",
+      "name": "Manga Kent",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-020",
+      "family": "Manga",
+      "name": "Manga Keitt",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-021",
+      "family": "Manga",
+      "name": "Manga Rosa",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-022",
+      "family": "Manga",
+      "name": "Manga Haden",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-023",
+      "family": "Manga",
+      "name": "Manga Van Dyke",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-024",
+      "family": "Manga",
+      "name": "Manga Tommy Atkins verde",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/mangas.png",
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-025",
+      "family": "Manga",
+      "name": "Manga Bourbon",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-026",
+      "family": "Manga",
+      "name": "Manga Coquinho",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "manga-027",
+      "family": "Manga",
+      "name": "Manga Espada",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-028",
+      "family": "Abacaxi",
+      "name": "Abacaxi Pérola maduro",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [
+        "abacaxi pérola"
+      ],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-029",
+      "family": "Abacaxi",
+      "name": "Abacaxi Havaí",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-030",
+      "family": "Abacaxi",
+      "name": "Abacaxi MD-2 Gold",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-031",
+      "family": "Abacaxi",
+      "name": "Abacaxi Jupi",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-032",
+      "family": "Abacaxi",
+      "name": "Abacaxi BRS Imperial",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "abacaxi-033",
+      "family": "Abacaxi",
+      "name": "Abacaxi Pérola verde",
+      "unit": "un.",
+      "packagingOptions": [
+        "solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "aliases": [],
+      "image": {
+        "url": "assets/variedades/abacaxis.png",
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-034",
+      "family": "Banana",
+      "name": "Banana prata",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-035",
+      "family": "Banana",
+      "name": "Banana nanica",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-036",
+      "family": "Banana",
+      "name": "Banana maçã",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-037",
+      "family": "Banana",
+      "name": "Banana ouro",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-038",
+      "family": "Banana",
+      "name": "Banana terra",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "banana-039",
+      "family": "Banana",
+      "name": "Banana figo",
+      "unit": "kg",
+      "packagingOptions": [
+        "cacho solto",
+        "caixa"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "mamao-040",
+      "family": "Mamão",
+      "name": "Mamão formosa redondo",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "mamao-041",
+      "family": "Mamão",
+      "name": "Mamão formosa comprido",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "mamao-042",
+      "family": "Mamão",
+      "name": "Mamão Calimosa",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "mamao-043",
+      "family": "Mamão",
+      "name": "Mamão Havaí Sunrise",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "mamao-044",
+      "family": "Mamão",
+      "name": "Mamão Havaí Golden",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "laranja-045",
+      "family": "Laranja",
+      "name": "Laranja pera",
+      "unit": "kg",
+      "packagingOptions": [
+        "saco",
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "laranja-046",
+      "family": "Laranja",
+      "name": "Laranja lima",
+      "unit": "kg",
+      "packagingOptions": [
+        "saco",
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "laranja-047",
+      "family": "Laranja",
+      "name": "Laranja Bahia",
+      "unit": "kg",
+      "packagingOptions": [
+        "saco",
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "laranja-048",
+      "family": "Laranja",
+      "name": "Laranja valência",
+      "unit": "kg",
+      "packagingOptions": [
+        "saco",
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "laranja-049",
+      "family": "Laranja",
+      "name": "Laranja seleta",
+      "unit": "kg",
+      "packagingOptions": [
+        "saco",
+        "caixa",
+        "solto"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-050",
+      "family": "Uva",
+      "name": "Uva Niágara",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-051",
+      "family": "Uva",
+      "name": "Uva Itália",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-052",
+      "family": "Uva",
+      "name": "Uva Brasil",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-053",
+      "family": "Uva",
+      "name": "Uva Crimson",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-054",
+      "family": "Uva",
+      "name": "Uva Thompson",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-055",
+      "family": "Uva",
+      "name": "Uva Rubi",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-056",
+      "family": "Uva",
+      "name": "Uva Vitória",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "uva-057",
+      "family": "Uva",
+      "name": "Uva Benitaka",
+      "unit": "kg",
+      "packagingOptions": [
+        "caixa",
+        "bandeja"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-058",
+      "family": "Abacate",
+      "name": "Abacate",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-059",
+      "family": "Acelga",
+      "name": "Acelga",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-060",
+      "family": "Acerola",
+      "name": "Acerola",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-061",
+      "family": "Agrião",
+      "name": "Agrião",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-062",
+      "family": "Alcachofra",
+      "name": "Alcachofra",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-063",
+      "family": "Alecrim",
+      "name": "Alecrim",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-064",
+      "family": "Alho",
+      "name": "Alho",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-065",
+      "family": "Alho-poró",
+      "name": "Alho-poró",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-066",
+      "family": "Almeirão",
+      "name": "Almeirão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-067",
+      "family": "Ameixa",
+      "name": "Ameixa",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-068",
+      "family": "Atemoia",
+      "name": "Atemoia",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-069",
+      "family": "Batata",
+      "name": "Batata",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-070",
+      "family": "Batata-doce",
+      "name": "Batata-doce",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-071",
+      "family": "Berinjela",
+      "name": "Berinjela",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-072",
+      "family": "Beterraba",
+      "name": "Beterraba",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-073",
+      "family": "Brócolis",
+      "name": "Brócolis",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-074",
+      "family": "Caju",
+      "name": "Caju",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-075",
+      "family": "Caqui",
+      "name": "Caqui",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-076",
+      "family": "Carambola",
+      "name": "Carambola",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-077",
+      "family": "Cebola",
+      "name": "Cebola",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-078",
+      "family": "Cenoura",
+      "name": "Cenoura",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-079",
+      "family": "Chicória",
+      "name": "Chicória",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-080",
+      "family": "Chuchu",
+      "name": "Chuchu",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-081",
+      "family": "Coco seco",
+      "name": "Coco seco",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-082",
+      "family": "Coco verde",
+      "name": "Coco verde",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-083",
+      "family": "Coentro",
+      "name": "Coentro",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-084",
+      "family": "Couve",
+      "name": "Couve",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-085",
+      "family": "Couve-flor",
+      "name": "Couve-flor",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-086",
+      "family": "Ervilha",
+      "name": "Ervilha",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-087",
+      "family": "Escarola",
+      "name": "Escarola",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-088",
+      "family": "Espinafre",
+      "name": "Espinafre",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-089",
+      "family": "Figo",
+      "name": "Figo",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-090",
+      "family": "Fruta do conde",
+      "name": "Fruta do conde",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-091",
+      "family": "Gengibre",
+      "name": "Gengibre",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-092",
+      "family": "Goiaba",
+      "name": "Goiaba",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-093",
+      "family": "Hortelã",
+      "name": "Hortelã",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-094",
+      "family": "Inhame",
+      "name": "Inhame",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-095",
+      "family": "Jabuticaba",
+      "name": "Jabuticaba",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-096",
+      "family": "Jaca",
+      "name": "Jaca",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-097",
+      "family": "Jiló",
+      "name": "Jiló",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-098",
+      "family": "Kiwi",
+      "name": "Kiwi",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-099",
+      "family": "Lichia",
+      "name": "Lichia",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-100",
+      "family": "Limão",
+      "name": "Limão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-101",
+      "family": "Maçã",
+      "name": "Maçã",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-102",
+      "family": "Mandioca",
+      "name": "Mandioca",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-103",
+      "family": "Mandioquinha",
+      "name": "Mandioquinha",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-104",
+      "family": "Manjericão",
+      "name": "Manjericão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-105",
+      "family": "Maracujá",
+      "name": "Maracujá",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-106",
+      "family": "Maxixe",
+      "name": "Maxixe",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-107",
+      "family": "Melancia",
+      "name": "Melancia",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-108",
+      "family": "Melão",
+      "name": "Melão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-109",
+      "family": "Mexerica",
+      "name": "Mexerica",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-110",
+      "family": "Milho verde",
+      "name": "Milho verde",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-111",
+      "family": "Morango",
+      "name": "Morango",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-112",
+      "family": "Mostarda",
+      "name": "Mostarda",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-113",
+      "family": "Nabo",
+      "name": "Nabo",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-114",
+      "family": "Nectarina",
+      "name": "Nectarina",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-115",
+      "family": "Nêspera",
+      "name": "Nêspera",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-116",
+      "family": "Orégano",
+      "name": "Orégano",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-117",
+      "family": "Pepino",
+      "name": "Pepino",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-118",
+      "family": "Pera",
+      "name": "Pera",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-119",
+      "family": "Pêssego",
+      "name": "Pêssego",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-120",
+      "family": "Pimenta",
+      "name": "Pimenta",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-121",
+      "family": "Pimentão",
+      "name": "Pimentão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-122",
+      "family": "Pinhão",
+      "name": "Pinhão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-123",
+      "family": "Pitaya",
+      "name": "Pitaya",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-124",
+      "family": "Quiabo",
+      "name": "Quiabo",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-125",
+      "family": "Rabanete",
+      "name": "Rabanete",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-126",
+      "family": "Repolho",
+      "name": "Repolho",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-127",
+      "family": "Rúcula",
+      "name": "Rúcula",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-128",
+      "family": "Salsa",
+      "name": "Salsa",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-129",
+      "family": "Salsão",
+      "name": "Salsão",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-130",
+      "family": "Tangerina",
+      "name": "Tangerina",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-131",
+      "family": "Tomilho",
+      "name": "Tomilho",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-132",
+      "family": "Vagem",
+      "name": "Vagem",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-133",
+      "family": "Alface",
+      "name": "Alface",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-134",
+      "family": "Abóbora",
+      "name": "Abóbora",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    },
+    {
+      "id": "familia-135",
+      "family": "Abobrinha",
+      "name": "Abobrinha",
+      "unit": "a confirmar",
+      "packagingOptions": [
+        "a confirmar pelo Box"
+      ],
+      "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
+      "aliases": [],
+      "image": null,
+      "imageKind": "pendente",
+      "offerStatus": "sob_consulta",
+      "sellerOffers": [],
+      "lotPhotos": []
+    }
+  ]
+}

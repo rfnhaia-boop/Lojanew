@@ -253,14 +253,14 @@ function home(){
  '<div class="section-heading"><h2>Mercado ao vivo</h2>'+routeButton('Ver feed','live')+'</div><div class="live-rail">'+activeLivePosts().slice(0,3).map(liveCard).join('')+'</div>'+
  '<div class="action-grid">'+[['Comprar pela lista','list','list'],['Repor meu estoque','box','stock'],['Planejar produção','leaf','production'],['Pedidos da equipe','team','team']].map(([label,ico,to])=>'<button class="metal glow" data-act="route" data-route="'+to+'">'+icon(ico)+label+'</button>').join('')+'</div>'+
  '<div class="chips">'+categories.map(c=>'<button class="metal chip" data-act="category" data-name="'+c+'">'+c+'</button>').join('')+'</div>'+
- '<div class="section-heading"><h2>Para abastecer</h2>'+routeButton('Ver tudo','explore')+'</div><div class="catalog">'+products.slice(0,4).map(p=>card(p)).join('')+'</div><p class="meta gap">Base CEASA · '+products.length+' produtos em '+categories.length+' categorias · Valores demonstrativos</p>';
+ '<div class="section-heading"><h2>Para abastecer</h2>'+routeButton('Ver tudo','explore')+'</div><div class="catalog">'+products.slice(0,4).map(p=>card(p)).join('')+'</div><a class="metal reference-link" href="catalogo-ceasa.html"><strong>Explore as variedades do CEASA ↗</strong><span>Tomate verde, vermelho e de vez · tipos de manga e abacaxi · base em expansão</span></a><p class="meta gap">Base CEASA · '+products.length+' produtos em '+categories.length+' categorias · Valores demonstrativos</p>';
 }
 function catalogResults(){
  const term=normal(query);
  return products.filter(p=>(category==='Todos'||p.category===category)&&(normal(p.name+' '+p.category+' '+p.alias.join(' ')).includes(term)||offers(p.id).some(o=>normal(vendor(o.vendor).name).includes(term)))).map(p=>card(p)).join('')||'<p class="notice" style="grid-column:1/-1">Nenhum produto encontrado. Tente outra busca ou categoria.</p>';
 }
 function explore(){
- return title('O que vamos comprar?','Base CEASA com '+products.length+' produtos para montar sua compra.')+'<form id="explore-search" class="search">'+icon('search')+'<input name="query" value="'+escape(query)+'" aria-label="Buscar produtos" placeholder="Produto, categoria ou box"></form><div class="chips">'+['Todos',...categories].map(c=>'<button class="metal chip" aria-pressed="'+(category===c)+'" data-act="filter" data-name="'+c+'">'+c+'</button>').join('')+'</div><div class="catalog" id="results">'+catalogResults()+'</div>';
+ return title('O que vamos comprar?','Base CEASA com '+products.length+' produtos para montar sua compra.')+'<a class="metal reference-link" href="catalogo-ceasa.html"><strong>Ver variedades e maturação ↗</strong><span>Referências CEAGESP · fotos ilustrativas separadas dos lotes reais</span></a><form id="explore-search" class="search">'+icon('search')+'<input name="query" value="'+escape(query)+'" aria-label="Buscar produtos" placeholder="Produto, categoria ou box"></form><div class="chips">'+['Todos',...categories].map(c=>'<button class="metal chip" aria-pressed="'+(category===c)+'" data-act="filter" data-name="'+c+'">'+c+'</button>').join('')+'</div><div class="catalog" id="results">'+catalogResults()+'</div>';
 }
 function boxView(id){
  const v=vendor(id);
