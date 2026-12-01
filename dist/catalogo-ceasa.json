@@ -25,6 +25,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -48,6 +50,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -73,6 +77,8 @@
       ],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -98,6 +104,8 @@
       ],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -123,6 +131,8 @@
       ],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -149,6 +159,8 @@
       ],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -172,6 +184,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -195,6 +209,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -218,6 +234,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/tomates.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -239,8 +257,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -256,8 +282,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -273,8 +307,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -290,8 +332,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -307,8 +357,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -324,8 +382,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/tomate/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/tomates-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -343,6 +409,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -368,6 +436,8 @@
       ],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -393,6 +463,8 @@
       ],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -416,6 +488,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -439,6 +513,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -462,6 +538,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -485,6 +563,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 0,
@@ -508,6 +588,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 1,
@@ -531,6 +613,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/mangas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 3,
         "x": 2,
@@ -552,8 +636,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mangas-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 1,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -569,8 +661,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mangas-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 1,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -586,8 +686,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/manga/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mangas-extra.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 1,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -607,6 +715,8 @@
       ],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 0,
@@ -630,6 +740,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 1,
@@ -653,6 +765,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 2,
@@ -676,6 +790,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 0,
@@ -699,6 +815,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 1,
@@ -722,6 +840,8 @@
       "aliases": [],
       "image": {
         "url": "assets/variedades/abacaxis.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
         "cols": 3,
         "rows": 2,
         "x": 2,
@@ -743,8 +863,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -760,8 +888,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -777,8 +913,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -794,8 +938,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -811,8 +963,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -828,8 +988,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/banana/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/bananas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -845,8 +1013,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mamoes.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -862,8 +1038,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mamoes.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -879,8 +1063,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mamoes.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -896,8 +1088,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mamoes.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -913,8 +1113,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/mamao/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/mamoes.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -931,8 +1139,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/laranjas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -949,8 +1165,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/laranjas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -967,8 +1191,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/laranjas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -985,8 +1217,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/laranjas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1003,8 +1243,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/laranja/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/laranjas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1020,8 +1268,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1037,8 +1293,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1054,8 +1318,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1071,8 +1343,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 3,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1088,8 +1368,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1105,8 +1393,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1122,8 +1418,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1139,8 +1443,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/hortipedia/uva/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/uvas.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 4,
+        "rows": 2,
+        "x": 3,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1155,8 +1467,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1171,8 +1491,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1187,8 +1515,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1203,8 +1539,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1219,8 +1563,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1235,8 +1587,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1251,8 +1611,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1267,8 +1635,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1283,8 +1659,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-01.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1299,8 +1683,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1315,8 +1707,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1331,8 +1731,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1347,8 +1755,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1363,8 +1779,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1379,8 +1803,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1395,8 +1827,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1411,8 +1851,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1427,8 +1875,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-02.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1443,8 +1899,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1459,8 +1923,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1475,8 +1947,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1491,8 +1971,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1507,8 +1995,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1523,8 +2019,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1539,8 +2043,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1555,8 +2067,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1571,8 +2091,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-03.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1587,8 +2115,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1603,8 +2139,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1619,8 +2163,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1635,8 +2187,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1651,8 +2211,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1667,8 +2235,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1683,8 +2259,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1699,8 +2283,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1715,8 +2307,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-04.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1731,8 +2331,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1747,8 +2355,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1763,8 +2379,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1779,8 +2403,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1795,8 +2427,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1811,8 +2451,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1827,8 +2475,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1843,8 +2499,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1859,8 +2523,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-05.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1875,8 +2547,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1891,8 +2571,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1907,8 +2595,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1923,8 +2619,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1939,8 +2643,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1955,8 +2667,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1971,8 +2691,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -1987,8 +2715,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2003,8 +2739,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-06.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2019,8 +2763,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2035,8 +2787,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2051,8 +2811,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2067,8 +2835,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2083,8 +2859,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2099,8 +2883,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2115,8 +2907,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2131,8 +2931,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2147,8 +2955,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-07.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2163,8 +2979,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2179,8 +3003,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2195,8 +3027,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2211,8 +3051,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2227,8 +3075,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2243,8 +3099,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2259,8 +3123,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 0,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2275,8 +3147,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 1,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2291,8 +3171,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-08.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 3,
+        "x": 2,
+        "y": 2
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2307,8 +3195,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2323,8 +3219,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2339,8 +3243,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 0
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2355,8 +3267,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 0,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2371,8 +3291,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 1,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []
@@ -2387,8 +3315,16 @@
       ],
       "source": "https://ceagesp.gov.br/hortiescolha/guia-de-variedades/",
       "aliases": [],
-      "image": null,
-      "imageKind": "pendente",
+      "image": {
+        "url": "assets/variedades/familias-09.png",
+        "revision": "transparent-20261130",
+        "transparent": true,
+        "cols": 3,
+        "rows": 2,
+        "x": 2,
+        "y": 1
+      },
+      "imageKind": "ilustrativa-gerada",
       "offerStatus": "sob_consulta",
       "sellerOffers": [],
       "lotPhotos": []

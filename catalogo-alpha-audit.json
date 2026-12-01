@@ -1,0 +1,546 @@
+{
+  "references": 135,
+  "sheets": 18,
+  "checks": [
+    {
+      "id": "tomate-001",
+      "transparent_fraction": 0.469
+    },
+    {
+      "id": "tomate-002",
+      "transparent_fraction": 0.441
+    },
+    {
+      "id": "tomate-003",
+      "transparent_fraction": 0.446
+    },
+    {
+      "id": "tomate-004",
+      "transparent_fraction": 0.404
+    },
+    {
+      "id": "tomate-005",
+      "transparent_fraction": 0.401
+    },
+    {
+      "id": "tomate-006",
+      "transparent_fraction": 0.423
+    },
+    {
+      "id": "tomate-007",
+      "transparent_fraction": 0.364
+    },
+    {
+      "id": "tomate-008",
+      "transparent_fraction": 0.359
+    },
+    {
+      "id": "tomate-009",
+      "transparent_fraction": 0.391
+    },
+    {
+      "id": "tomate-010",
+      "transparent_fraction": 0.583
+    },
+    {
+      "id": "tomate-011",
+      "transparent_fraction": 0.59
+    },
+    {
+      "id": "tomate-012",
+      "transparent_fraction": 0.371
+    },
+    {
+      "id": "tomate-013",
+      "transparent_fraction": 0.311
+    },
+    {
+      "id": "tomate-014",
+      "transparent_fraction": 0.31
+    },
+    {
+      "id": "tomate-015",
+      "transparent_fraction": 0.393
+    },
+    {
+      "id": "manga-016",
+      "transparent_fraction": 0.458
+    },
+    {
+      "id": "manga-017",
+      "transparent_fraction": 0.441
+    },
+    {
+      "id": "manga-018",
+      "transparent_fraction": 0.364
+    },
+    {
+      "id": "manga-019",
+      "transparent_fraction": 0.346
+    },
+    {
+      "id": "manga-020",
+      "transparent_fraction": 0.372
+    },
+    {
+      "id": "manga-021",
+      "transparent_fraction": 0.484
+    },
+    {
+      "id": "manga-022",
+      "transparent_fraction": 0.344
+    },
+    {
+      "id": "manga-023",
+      "transparent_fraction": 0.496
+    },
+    {
+      "id": "manga-024",
+      "transparent_fraction": 0.374
+    },
+    {
+      "id": "manga-025",
+      "transparent_fraction": 0.591
+    },
+    {
+      "id": "manga-026",
+      "transparent_fraction": 0.784
+    },
+    {
+      "id": "manga-027",
+      "transparent_fraction": 0.709
+    },
+    {
+      "id": "abacaxi-028",
+      "transparent_fraction": 0.743
+    },
+    {
+      "id": "abacaxi-029",
+      "transparent_fraction": 0.561
+    },
+    {
+      "id": "abacaxi-030",
+      "transparent_fraction": 0.667
+    },
+    {
+      "id": "abacaxi-031",
+      "transparent_fraction": 0.632
+    },
+    {
+      "id": "abacaxi-032",
+      "transparent_fraction": 0.664
+    },
+    {
+      "id": "abacaxi-033",
+      "transparent_fraction": 0.509
+    },
+    {
+      "id": "banana-034",
+      "transparent_fraction": 0.463
+    },
+    {
+      "id": "banana-035",
+      "transparent_fraction": 0.474
+    },
+    {
+      "id": "banana-036",
+      "transparent_fraction": 0.611
+    },
+    {
+      "id": "banana-037",
+      "transparent_fraction": 0.726
+    },
+    {
+      "id": "banana-038",
+      "transparent_fraction": 0.438
+    },
+    {
+      "id": "banana-039",
+      "transparent_fraction": 0.574
+    },
+    {
+      "id": "mamao-040",
+      "transparent_fraction": 0.482
+    },
+    {
+      "id": "mamao-041",
+      "transparent_fraction": 0.451
+    },
+    {
+      "id": "mamao-042",
+      "transparent_fraction": 0.46
+    },
+    {
+      "id": "mamao-043",
+      "transparent_fraction": 0.539
+    },
+    {
+      "id": "mamao-044",
+      "transparent_fraction": 0.517
+    },
+    {
+      "id": "laranja-045",
+      "transparent_fraction": 0.341
+    },
+    {
+      "id": "laranja-046",
+      "transparent_fraction": 0.373
+    },
+    {
+      "id": "laranja-047",
+      "transparent_fraction": 0.319
+    },
+    {
+      "id": "laranja-048",
+      "transparent_fraction": 0.383
+    },
+    {
+      "id": "laranja-049",
+      "transparent_fraction": 0.325
+    },
+    {
+      "id": "uva-050",
+      "transparent_fraction": 0.432
+    },
+    {
+      "id": "uva-051",
+      "transparent_fraction": 0.453
+    },
+    {
+      "id": "uva-052",
+      "transparent_fraction": 0.396
+    },
+    {
+      "id": "uva-053",
+      "transparent_fraction": 0.407
+    },
+    {
+      "id": "uva-054",
+      "transparent_fraction": 0.468
+    },
+    {
+      "id": "uva-055",
+      "transparent_fraction": 0.419
+    },
+    {
+      "id": "uva-056",
+      "transparent_fraction": 0.411
+    },
+    {
+      "id": "uva-057",
+      "transparent_fraction": 0.381
+    },
+    {
+      "id": "familia-058",
+      "transparent_fraction": 0.401
+    },
+    {
+      "id": "familia-059",
+      "transparent_fraction": 0.304
+    },
+    {
+      "id": "familia-060",
+      "transparent_fraction": 0.589
+    },
+    {
+      "id": "familia-061",
+      "transparent_fraction": 0.315
+    },
+    {
+      "id": "familia-062",
+      "transparent_fraction": 0.456
+    },
+    {
+      "id": "familia-063",
+      "transparent_fraction": 0.473
+    },
+    {
+      "id": "familia-064",
+      "transparent_fraction": 0.443
+    },
+    {
+      "id": "familia-065",
+      "transparent_fraction": 0.581
+    },
+    {
+      "id": "familia-066",
+      "transparent_fraction": 0.257
+    },
+    {
+      "id": "familia-067",
+      "transparent_fraction": 0.467
+    },
+    {
+      "id": "familia-068",
+      "transparent_fraction": 0.481
+    },
+    {
+      "id": "familia-069",
+      "transparent_fraction": 0.408
+    },
+    {
+      "id": "familia-070",
+      "transparent_fraction": 0.367
+    },
+    {
+      "id": "familia-071",
+      "transparent_fraction": 0.477
+    },
+    {
+      "id": "familia-072",
+      "transparent_fraction": 0.411
+    },
+    {
+      "id": "familia-073",
+      "transparent_fraction": 0.318
+    },
+    {
+      "id": "familia-074",
+      "transparent_fraction": 0.43
+    },
+    {
+      "id": "familia-075",
+      "transparent_fraction": 0.385
+    },
+    {
+      "id": "familia-076",
+      "transparent_fraction": 0.407
+    },
+    {
+      "id": "familia-077",
+      "transparent_fraction": 0.443
+    },
+    {
+      "id": "familia-078",
+      "transparent_fraction": 0.581
+    },
+    {
+      "id": "familia-079",
+      "transparent_fraction": 0.361
+    },
+    {
+      "id": "familia-080",
+      "transparent_fraction": 0.443
+    },
+    {
+      "id": "familia-081",
+      "transparent_fraction": 0.367
+    },
+    {
+      "id": "familia-082",
+      "transparent_fraction": 0.369
+    },
+    {
+      "id": "familia-083",
+      "transparent_fraction": 0.394
+    },
+    {
+      "id": "familia-084",
+      "transparent_fraction": 0.264
+    },
+    {
+      "id": "familia-085",
+      "transparent_fraction": 0.342
+    },
+    {
+      "id": "familia-086",
+      "transparent_fraction": 0.421
+    },
+    {
+      "id": "familia-087",
+      "transparent_fraction": 0.27
+    },
+    {
+      "id": "familia-088",
+      "transparent_fraction": 0.271
+    },
+    {
+      "id": "familia-089",
+      "transparent_fraction": 0.436
+    },
+    {
+      "id": "familia-090",
+      "transparent_fraction": 0.457
+    },
+    {
+      "id": "familia-091",
+      "transparent_fraction": 0.414
+    },
+    {
+      "id": "familia-092",
+      "transparent_fraction": 0.376
+    },
+    {
+      "id": "familia-093",
+      "transparent_fraction": 0.333
+    },
+    {
+      "id": "familia-094",
+      "transparent_fraction": 0.367
+    },
+    {
+      "id": "familia-095",
+      "transparent_fraction": 0.217
+    },
+    {
+      "id": "familia-096",
+      "transparent_fraction": 0.342
+    },
+    {
+      "id": "familia-097",
+      "transparent_fraction": 0.305
+    },
+    {
+      "id": "familia-098",
+      "transparent_fraction": 0.231
+    },
+    {
+      "id": "familia-099",
+      "transparent_fraction": 0.223
+    },
+    {
+      "id": "familia-100",
+      "transparent_fraction": 0.28
+    },
+    {
+      "id": "familia-101",
+      "transparent_fraction": 0.214
+    },
+    {
+      "id": "familia-102",
+      "transparent_fraction": 0.227
+    },
+    {
+      "id": "familia-103",
+      "transparent_fraction": 0.434
+    },
+    {
+      "id": "familia-104",
+      "transparent_fraction": 0.425
+    },
+    {
+      "id": "familia-105",
+      "transparent_fraction": 0.416
+    },
+    {
+      "id": "familia-106",
+      "transparent_fraction": 0.318
+    },
+    {
+      "id": "familia-107",
+      "transparent_fraction": 0.352
+    },
+    {
+      "id": "familia-108",
+      "transparent_fraction": 0.399
+    },
+    {
+      "id": "familia-109",
+      "transparent_fraction": 0.315
+    },
+    {
+      "id": "familia-110",
+      "transparent_fraction": 0.325
+    },
+    {
+      "id": "familia-111",
+      "transparent_fraction": 0.239
+    },
+    {
+      "id": "familia-112",
+      "transparent_fraction": 0.261
+    },
+    {
+      "id": "familia-113",
+      "transparent_fraction": 0.276
+    },
+    {
+      "id": "familia-114",
+      "transparent_fraction": 0.416
+    },
+    {
+      "id": "familia-115",
+      "transparent_fraction": 0.327
+    },
+    {
+      "id": "familia-116",
+      "transparent_fraction": 0.342
+    },
+    {
+      "id": "familia-117",
+      "transparent_fraction": 0.47
+    },
+    {
+      "id": "familia-118",
+      "transparent_fraction": 0.429
+    },
+    {
+      "id": "familia-119",
+      "transparent_fraction": 0.399
+    },
+    {
+      "id": "familia-120",
+      "transparent_fraction": 0.371
+    },
+    {
+      "id": "familia-121",
+      "transparent_fraction": 0.362
+    },
+    {
+      "id": "familia-122",
+      "transparent_fraction": 0.4
+    },
+    {
+      "id": "familia-123",
+      "transparent_fraction": 0.369
+    },
+    {
+      "id": "familia-124",
+      "transparent_fraction": 0.365
+    },
+    {
+      "id": "familia-125",
+      "transparent_fraction": 0.246
+    },
+    {
+      "id": "familia-126",
+      "transparent_fraction": 0.31
+    },
+    {
+      "id": "familia-127",
+      "transparent_fraction": 0.376
+    },
+    {
+      "id": "familia-128",
+      "transparent_fraction": 0.37
+    },
+    {
+      "id": "familia-129",
+      "transparent_fraction": 0.445
+    },
+    {
+      "id": "familia-130",
+      "transparent_fraction": 0.364
+    },
+    {
+      "id": "familia-131",
+      "transparent_fraction": 0.457
+    },
+    {
+      "id": "familia-132",
+      "transparent_fraction": 0.464
+    },
+    {
+      "id": "familia-133",
+      "transparent_fraction": 0.328
+    },
+    {
+      "id": "familia-134",
+      "transparent_fraction": 0.359
+    },
+    {
+      "id": "familia-135",
+      "transparent_fraction": 0.459
+    }
+  ]
+}
